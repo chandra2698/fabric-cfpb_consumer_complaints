@@ -1,5 +1,5 @@
 SELECT TOP (10) *
-FROM [lh_cfpb_complaints].[silver].[consumer_complaints];
+FROM [lh_pp_complaints].[silver].[consumer_complaints];
 
 CREATE SCHEMA gold; 
 
