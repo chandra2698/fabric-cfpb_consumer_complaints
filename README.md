@@ -4,7 +4,7 @@ An end-to-end data engineering and analytics project built with Microsoft Fabric
 
 The project follows the complete journey from raw CSV ingestion to a Power BI report, including data quality checks, category standardization, dimensional modeling, pipeline orchestration and DEV-to-PROD deployment.
 
-Created by **Rutuja Kadam | DataToCrunch**.
+Created by ** Chandra buddala **.
 
 ## Project Overview
 
@@ -299,6 +299,6 @@ Update workspace references, item identifiers, connection settings and source pa
 
 ## Author
 
-**Rutuja Kadam — DataToCrunch**
+** chandra buddala**
 
 Hands-on data engineering projects covering Microsoft Fabric, Databricks and Power BI.
